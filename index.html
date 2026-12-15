@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+  <meta name="theme-color" content="#65dfe9" />
+  <meta name="description" content="Time your cuts, uncover funny animal reactions, and fill your Meme Slice gallery." />
+  <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+  <title>Meme Slice</title>
+  <style>body{margin:0;background:#73deeb}#loading{position:fixed;inset:0;display:grid;place-content:center;color:#252046;font:bold 20px system-ui;text-align:center}#loading[hidden]{display:none}</style>
+  <script type="module" crossorigin src="./assets/index-DS_WaEgm.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/three-core-Heo6ApVy.js">
+  <link rel="modulepreload" crossorigin href="./assets/three-renderer-C7m95Kg0.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-BkGgD0-g.css">
+</head>
+<body>
+  <main id="app">
+    <div id="backdrop" aria-hidden="true"></div>
+    <canvas id="scene" aria-hidden="true"></canvas>
+    <button id="playfield" type="button" aria-label="Slice at the center line" disabled></button>
+    <div id="hud" hidden></div>
+    <div id="loading" role="status">Getting the board ready…</div>
+    <dialog id="panel" aria-labelledby="modal-heading"></dialog>
+    <div id="status" role="status" class="sr"></div>
+  </main>
+  <noscript>Meme Slice needs JavaScript and WebGL 2.</noscript>
+</body>
+</html>
